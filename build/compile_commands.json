@@ -1,0 +1,128 @@
+[
+{
+  "directory": "/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build/RegistryProtectionTools_autogen/include\" -I\"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src\" -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -g -std=c++17 -Wall -Wextra -Wpedantic -fPIC -o CMakeFiles/RegistryProtectionTools.dir/RegistryProtectionTools_autogen/mocs_compilation.cpp.o -c \"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build/RegistryProtectionTools_autogen/mocs_compilation.cpp\"",
+  "file": "/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build/RegistryProtectionTools_autogen/mocs_compilation.cpp",
+  "output": "CMakeFiles/RegistryProtectionTools.dir/RegistryProtectionTools_autogen/mocs_compilation.cpp.o"
+},
+{
+  "directory": "/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build/RegistryProtectionTools_autogen/include\" -I\"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src\" -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -g -std=c++17 -Wall -Wextra -Wpedantic -fPIC -o CMakeFiles/RegistryProtectionTools.dir/src/main.cpp.o -c \"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src/main.cpp\"",
+  "file": "/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src/main.cpp",
+  "output": "CMakeFiles/RegistryProtectionTools.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build/RegistryProtectionTools_autogen/include\" -I\"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src\" -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -g -std=c++17 -Wall -Wextra -Wpedantic -fPIC -o CMakeFiles/RegistryProtectionTools.dir/src/app/ApplicationContext.cpp.o -c \"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src/app/ApplicationContext.cpp\"",
+  "file": "/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src/app/ApplicationContext.cpp",
+  "output": "CMakeFiles/RegistryProtectionTools.dir/src/app/ApplicationContext.cpp.o"
+},
+{
+  "directory": "/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build/RegistryProtectionTools_autogen/include\" -I\"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src\" -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -g -std=c++17 -Wall -Wextra -Wpedantic -fPIC -o CMakeFiles/RegistryProtectionTools.dir/src/infrastructure/Config.cpp.o -c \"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src/infrastructure/Config.cpp\"",
+  "file": "/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src/infrastructure/Config.cpp",
+  "output": "CMakeFiles/RegistryProtectionTools.dir/src/infrastructure/Config.cpp.o"
+},
+{
+  "directory": "/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build/RegistryProtectionTools_autogen/include\" -I\"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src\" -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -g -std=c++17 -Wall -Wextra -Wpedantic -fPIC -o CMakeFiles/RegistryProtectionTools.dir/src/infrastructure/DbConnection.cpp.o -c \"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src/infrastructure/DbConnection.cpp\"",
+  "file": "/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src/infrastructure/DbConnection.cpp",
+  "output": "CMakeFiles/RegistryProtectionTools.dir/src/infrastructure/DbConnection.cpp.o"
+},
+{
+  "directory": "/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build/RegistryProtectionTools_autogen/include\" -I\"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src\" -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -g -std=c++17 -Wall -Wextra -Wpedantic -fPIC -o CMakeFiles/RegistryProtectionTools.dir/src/infrastructure/SqlFileLoader.cpp.o -c \"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src/infrastructure/SqlFileLoader.cpp\"",
+  "file": "/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src/infrastructure/SqlFileLoader.cpp",
+  "output": "CMakeFiles/RegistryProtectionTools.dir/src/infrastructure/SqlFileLoader.cpp.o"
+},
+{
+  "directory": "/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build/RegistryProtectionTools_autogen/include\" -I\"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src\" -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -g -std=c++17 -Wall -Wextra -Wpedantic -fPIC -o CMakeFiles/RegistryProtectionTools.dir/src/infrastructure/DatabaseGateway.cpp.o -c \"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src/infrastructure/DatabaseGateway.cpp\"",
+  "file": "/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src/infrastructure/DatabaseGateway.cpp",
+  "output": "CMakeFiles/RegistryProtectionTools.dir/src/infrastructure/DatabaseGateway.cpp.o"
+},
+{
+  "directory": "/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build/RegistryProtectionTools_autogen/include\" -I\"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src\" -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -g -std=c++17 -Wall -Wextra -Wpedantic -fPIC -o CMakeFiles/RegistryProtectionTools.dir/src/infrastructure/Logger.cpp.o -c \"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src/infrastructure/Logger.cpp\"",
+  "file": "/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src/infrastructure/Logger.cpp",
+  "output": "CMakeFiles/RegistryProtectionTools.dir/src/infrastructure/Logger.cpp.o"
+},
+{
+  "directory": "/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build/RegistryProtectionTools_autogen/include\" -I\"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src\" -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -g -std=c++17 -Wall -Wextra -Wpedantic -fPIC -o CMakeFiles/RegistryProtectionTools.dir/src/repository/ProtectionToolRepository.cpp.o -c \"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src/repository/ProtectionToolRepository.cpp\"",
+  "file": "/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src/repository/ProtectionToolRepository.cpp",
+  "output": "CMakeFiles/RegistryProtectionTools.dir/src/repository/ProtectionToolRepository.cpp.o"
+},
+{
+  "directory": "/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build/RegistryProtectionTools_autogen/include\" -I\"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src\" -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -g -std=c++17 -Wall -Wextra -Wpedantic -fPIC -o CMakeFiles/RegistryProtectionTools.dir/src/service/ProtectionToolService.cpp.o -c \"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src/service/ProtectionToolService.cpp\"",
+  "file": "/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src/service/ProtectionToolService.cpp",
+  "output": "CMakeFiles/RegistryProtectionTools.dir/src/service/ProtectionToolService.cpp.o"
+},
+{
+  "directory": "/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build/RegistryProtectionTools_autogen/include\" -I\"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src\" -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -g -std=c++17 -Wall -Wextra -Wpedantic -fPIC -o CMakeFiles/RegistryProtectionTools.dir/src/ui/MainWindow.cpp.o -c \"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src/ui/MainWindow.cpp\"",
+  "file": "/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src/ui/MainWindow.cpp",
+  "output": "CMakeFiles/RegistryProtectionTools.dir/src/ui/MainWindow.cpp.o"
+},
+{
+  "directory": "/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build/RegistryProtectionTools_autogen/include\" -I\"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src\" -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -g -std=c++17 -Wall -Wextra -Wpedantic -fPIC -o CMakeFiles/RegistryProtectionTools.dir/src/ui/ToolFormDialog.cpp.o -c \"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src/ui/ToolFormDialog.cpp\"",
+  "file": "/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src/ui/ToolFormDialog.cpp",
+  "output": "CMakeFiles/RegistryProtectionTools.dir/src/ui/ToolFormDialog.cpp.o"
+},
+{
+  "directory": "/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build/RegistryProtectionTools_autogen/include\" -I\"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src\" -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -g -std=c++17 -Wall -Wextra -Wpedantic -fPIC -o CMakeFiles/RegistryProtectionTools.dir/src/ui/ToolDetailsWidget.cpp.o -c \"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src/ui/ToolDetailsWidget.cpp\"",
+  "file": "/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src/ui/ToolDetailsWidget.cpp",
+  "output": "CMakeFiles/RegistryProtectionTools.dir/src/ui/ToolDetailsWidget.cpp.o"
+},
+{
+  "directory": "/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build/RegistryProtectionTools_autogen/include\" -I\"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src\" -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -g -std=c++17 -Wall -Wextra -Wpedantic -fPIC -o CMakeFiles/RegistryProtectionTools.dir/src/ui/models/ProtectionToolTableModel.cpp.o -c \"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src/ui/models/ProtectionToolTableModel.cpp\"",
+  "file": "/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src/ui/models/ProtectionToolTableModel.cpp",
+  "output": "CMakeFiles/RegistryProtectionTools.dir/src/ui/models/ProtectionToolTableModel.cpp.o"
+},
+{
+  "directory": "/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build/RegistryProtectionTools_autogen/include\" -I\"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src\" -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -g -std=c++17 -Wall -Wextra -Wpedantic -fPIC -o CMakeFiles/RegistryProtectionTools.dir/src/repository/UserRepository.cpp.o -c \"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src/repository/UserRepository.cpp\"",
+  "file": "/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src/repository/UserRepository.cpp",
+  "output": "CMakeFiles/RegistryProtectionTools.dir/src/repository/UserRepository.cpp.o"
+},
+{
+  "directory": "/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build/RegistryProtectionTools_autogen/include\" -I\"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src\" -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -g -std=c++17 -Wall -Wextra -Wpedantic -fPIC -o CMakeFiles/RegistryProtectionTools.dir/src/service/AuthService.cpp.o -c \"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src/service/AuthService.cpp\"",
+  "file": "/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src/service/AuthService.cpp",
+  "output": "CMakeFiles/RegistryProtectionTools.dir/src/service/AuthService.cpp.o"
+},
+{
+  "directory": "/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build/RegistryProtectionTools_autogen/include\" -I\"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src\" -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -g -std=c++17 -Wall -Wextra -Wpedantic -fPIC -o CMakeFiles/RegistryProtectionTools.dir/src/service/UserAdminService.cpp.o -c \"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src/service/UserAdminService.cpp\"",
+  "file": "/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src/service/UserAdminService.cpp",
+  "output": "CMakeFiles/RegistryProtectionTools.dir/src/service/UserAdminService.cpp.o"
+},
+{
+  "directory": "/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build/RegistryProtectionTools_autogen/include\" -I\"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src\" -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -g -std=c++17 -Wall -Wextra -Wpedantic -fPIC -o CMakeFiles/RegistryProtectionTools.dir/src/ui/LoginDialog.cpp.o -c \"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src/ui/LoginDialog.cpp\"",
+  "file": "/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src/ui/LoginDialog.cpp",
+  "output": "CMakeFiles/RegistryProtectionTools.dir/src/ui/LoginDialog.cpp.o"
+},
+{
+  "directory": "/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build/RegistryProtectionTools_autogen/include\" -I\"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src\" -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -g -std=c++17 -Wall -Wextra -Wpedantic -fPIC -o CMakeFiles/RegistryProtectionTools.dir/src/ui/UserAdminDialog.cpp.o -c \"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src/ui/UserAdminDialog.cpp\"",
+  "file": "/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src/ui/UserAdminDialog.cpp",
+  "output": "CMakeFiles/RegistryProtectionTools.dir/src/ui/UserAdminDialog.cpp.o"
+},
+{
+  "directory": "/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build/RegistryProtectionTools_autogen/include\" -I\"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src\" -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -g -std=c++17 -Wall -Wextra -Wpedantic -fPIC -o CMakeFiles/RegistryProtectionTools.dir/src/ui/CreateUserDialog.cpp.o -c \"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src/ui/CreateUserDialog.cpp\"",
+  "file": "/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src/ui/CreateUserDialog.cpp",
+  "output": "CMakeFiles/RegistryProtectionTools.dir/src/ui/CreateUserDialog.cpp.o"
+},
+{
+  "directory": "/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build/RegistryProtectionTools_autogen/include\" -I\"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src\" -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -g -std=c++17 -Wall -Wextra -Wpedantic -fPIC -o CMakeFiles/RegistryProtectionTools.dir/src/ui/ChangePasswordDialog.cpp.o -c \"/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src/ui/ChangePasswordDialog.cpp\"",
+  "file": "/home/kovalev/Рабочий стол/Programming/registry-protection-tools/src/ui/ChangePasswordDialog.cpp",
+  "output": "CMakeFiles/RegistryProtectionTools.dir/src/ui/ChangePasswordDialog.cpp.o"
+}
+]

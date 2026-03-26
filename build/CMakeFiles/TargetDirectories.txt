@@ -1,0 +1,5 @@
+/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build/CMakeFiles/RegistryProtectionTools.dir
+/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build/CMakeFiles/edit_cache.dir
+/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build/CMakeFiles/rebuild_cache.dir
+/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build/CMakeFiles/RegistryProtectionTools_autogen_timestamp_deps.dir
+/home/kovalev/Рабочий стол/Programming/registry-protection-tools/build/CMakeFiles/RegistryProtectionTools_autogen.dir

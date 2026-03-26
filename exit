@@ -1,0 +1,7 @@
+ username | role_name | is_active |                        password_hash                         
+----------+-----------+-----------+--------------------------------------------------------------
+ admin    | ADMIN     | t         | $2a$06$Bo0H7lUkb1V9Ev3JyBgZQ.iyeE0nijN1ug9j53e7ROe21ZxY2l8Ia
+ editor   | EDITOR    | t         | $2a$06$z4klCwY8tCeemn20uxBFWOzNgHDtphBGW4u/RSZ5R7a0NkSm9UL8W
+ observer | OBSERVER  | t         | $2a$06$UU2rLXOPAGgXIpn1cz9MBufer8Fv.vhsfKWJo5gAbW5pMqmlEg9OC
+(3 rows)
+

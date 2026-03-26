@@ -1,0 +1,4 @@
+# Hashes of file build rules.
+6b4a120b78c4334c2c249f464d9f8564 CMakeFiles/RegistryProtectionTools_autogen
+6b4a120b78c4334c2c249f464d9f8564 CMakeFiles/RegistryProtectionTools_autogen_timestamp_deps
+e6642e749f212e011c6aff1e5d4057fe RegistryProtectionTools_autogen/timestamp
